@@ -1,0 +1,21 @@
+{
+  "name": "trading-bot-starter",
+  "version": "0.1.0",
+  "description": "Minimal Oracle-gated trading bot template using Headless Oracle V5",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts"
+  },
+  "dependencies": {
+    "@headlessoracle/client": "^0.1.0",
+    "@headlessoracle/verify": "^1.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0"
+  },
+  "keywords": ["trading", "bot", "oracle", "market", "ai-agents"],
+  "license": "MIT"
+}
